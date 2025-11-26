@@ -1,0 +1,219 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+/* GastroHub Custom Colors and Fonts */
+:root {
+  --radius: 0.625rem;
+  --background: #F7F8F9; /* Branco Gelo */
+  --foreground: #1A1A1A; /* Cinza Grafite */
+  
+  /* GastroHub Palette */
+  --gastrohub-primary: #0A2E36; /* Azul Petróleo Profundo */
+  --gastrohub-secondary: #1ED760; /* Verde Menta */
+  --gastrohub-accent: #C7A252; /* Dourado Queimado */
+  --gastrohub-neutral-dark: #1A1A1A; /* Cinza Grafite */
+  --gastrohub-neutral-light: #F7F8F9; /* Branco Gelo */
+  --gastrohub-neutral-gray: #E5E5E5; /* Cinza Claro */
+  
+  /* Fonts */
+  --font-inter: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-poppins: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  
+  /* Additional font families for AI usage */
+  --font-roboto: "Roboto", ui-sans-serif, system-ui, sans-serif;
+  --font-open-sans: "Open Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-source-code: "Source Code Pro", ui-monospace, SFMono-Regular, monospace;
+  --font-fira-code: "Fira Code", ui-monospace, SFMono-Regular, monospace;
+  --font-jetbrains: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --card: #FFFFFF;
+  --card-foreground: #1A1A1A;
+  --popover: #FFFFFF;
+  --popover-foreground: #1A1A1A;
+  --primary: #0A2E36;
+  --primary-foreground: #F7F8F9;
+  --secondary: #1ED760;
+  --secondary-foreground: #0A2E36;
+  --muted: #E5E5E5;
+  --muted-foreground: #1A1A1A;
+  --accent: #C7A252;
+  --accent-foreground: #0A2E36;
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: #E5E5E5;
+  --input: #E5E5E5;
+  --ring: #0A2E36;
+  --chart-1: #0A2E36;
+  --chart-2: #1ED760;
+  --chart-3: #C7A252;
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --sidebar: #F7F8F9;
+  --sidebar-foreground: #1A1A1A;
+  --sidebar-primary: #0A2E36;
+  --sidebar-primary-foreground: #F7F8F9;
+  --sidebar-accent: #E5E5E5;
+  --sidebar-accent-foreground: #1A1A1A;
+  --sidebar-border: #E5E5E5;
+  --sidebar-ring: #0A2E36;
+}
+
+.dark {
+  --background: #1A1A1A; /* Cinza Grafite */
+  --foreground: #F7F8F9; /* Branco Gelo */
+  --card: #2A2A2A; /* Dark card */
+  --card-foreground: #F7F8F9;
+  --popover: #2A2A2A;
+  --popover-foreground: #F7F8F9;
+  --primary: #0A2E36;
+  --primary-foreground: #F7F8F9;
+  --secondary: #1ED760;
+  --secondary-foreground: #0A2E36;
+  --muted: #3A3A3A; /* Dark muted */
+  --muted-foreground: #E5E5E5;
+  --accent: #C7A252;
+  --accent-foreground: #0A2E36;
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: rgba(255, 255, 255, 0.1);
+  --input: rgba(255, 255, 255, 0.15);
+  --ring: #1ED760;
+  --chart-1: #0A2E36;
+  --chart-2: #1ED760;
+  --chart-3: #C7A252;
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: #1A1A1A;
+  --sidebar-foreground: #F7F8F9;
+  --sidebar-primary: #0A2E36;
+  --sidebar-primary-foreground: #F7F8F9;
+  --sidebar-accent: #3A3A3A;
+  --sidebar-accent-foreground: #F7F8F9;
+  --sidebar-border: rgba(255, 255, 255, 0.1);
+  --sidebar-ring: #1ED760;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-family: var(--font-poppins);
+  }
+  
+  /* GastroHub Custom Styles */
+  .gastrohub-card {
+    @apply bg-card rounded-lg shadow-sm border border-border p-4;
+    border-radius: 16px 24px;
+  }
+  
+  .gastrohub-button-primary {
+    @apply bg-primary text-primary-foreground font-semibold uppercase tracking-wider px-4 py-2 rounded-lg transition-all duration-200;
+    letter-spacing: 0.02em;
+  }
+  
+  .gastrohub-button-primary:hover {
+    @apply scale-105 shadow-lg;
+    box-shadow: 0 4px 12px rgba(10, 46, 54, 0.3);
+  }
+  
+  .gastrohub-button-secondary {
+    @apply bg-secondary text-secondary-foreground font-semibold uppercase tracking-wider px-4 py-2 rounded-lg transition-all duration-200;
+    letter-spacing: 0.02em;
+  }
+  
+  .gastrohub-button-secondary:hover {
+    @apply scale-105 shadow-lg;
+    box-shadow: 0 4px 12px rgba(30, 215, 96, 0.3);
+  }
+  
+  .gastrohub-text-title {
+    @apply font-bold text-xl leading-tight;
+  }
+  
+  .gastrohub-text-subtitle {
+    @apply font-semibold text-lg leading-snug;
+  }
+  
+  .gastrohub-text-body {
+    @apply font-medium leading-relaxed;
+  }
+  
+  /* Microinteractions */
+  .hover-lift {
+    @apply transition-transform duration-200;
+  }
+  
+  .hover-lift:hover {
+    @apply scale-103;
+  }
+  
+  .fade-in {
+    animation: fadeIn 0.3s ease-in-out;
+  }
+  
+  .slide-up {
+    animation: slideUp 0.3s ease-out;
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  
+  @keyframes slideUp {
+    from { transform: translateY(20px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+  
+  /* Scroll behavior */
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  /* Skeleton loader */
+  .skeleton {
+    @apply bg-muted animate-pulse rounded;
+  }
+}
